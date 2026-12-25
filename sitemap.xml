@@ -1,9 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://xiamusic.cv/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://xiamusic.cv/images/hero/hero-showcase.webp</image:loc>
+      <image:title>Xia Music Cross-Platform Player Showcase</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://xiamusic.cv/images/hero/reality-now-playing.webp</image:loc>
+      <image:title>Xia Music Liquid Glass Now Playing on Android</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://xiamusic.cv/screenshots/desktop-lyrics-dark.webp</image:loc>
+      <image:title>Xia Music Windows Desktop Lyrics Theater</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://xiamusic.cv/screenshots/desktop-home-dark.webp</image:loc>
+      <image:title>Xia Music Windows Desktop Home Feed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://xiamusic.cv/screenshots/mobile-home.webp</image:loc>
+      <image:title>Xia Music Android Mobile Home Screen</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://xiamusic.cv/images/hero/hero-showcase.webp</video:thumbnail_loc>
+      <video:title>Xia Music 24-Second Product Motion Showcase</video:title>
+      <video:description>Overview of Xia Music 4 Now Playing styles, 4 UI languages, 32-320+ kbps streaming, and 10-band equalizer.</video:description>
+      <video:content_loc>https://xiamusic.cv/video/xia-concept-ad.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://xiamusic.cv/images/lifestyle/city-walk.webp</video:thumbnail_loc>
+      <video:title>Xia Music 60-Second Lifestyle Film</video:title>
+      <video:description>Cross-platform music listening across Android, iOS, and Windows Desktop from commute to desk focus.</video:description>
+      <video:content_loc>https://xiamusic.cv/video/xia-commercial-60s.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+    </video:video>
   </url>
 </urlset>

@@ -1,0 +1,16 @@
+# Xia Music
+> Free, ad-free cross-platform music streaming and local lossless FLAC/WAV audio player for Android, iOS, and Windows Desktop.
+
+- Official Website: https://xiamusic.cv/
+- Releases Archive: https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/tag/v1.3.12
+
+## Latest Verified Releases
+- Android v1.3.12 (Build 115): 4.5 MiB APK, Android 8.0+ (API 26)
+- iOS v1.3.12 (Build 116): 5.7 MiB unsigned arm64 IPA, iOS 15.0+ (iPhone 7 and newer)
+- Windows Desktop v1.2.8 (Build 128): 43.9 MiB EXE Installer & 54.7 MiB Portable ZIP, Windows 10/11 (x64)
+
+## Key Capabilities
+- 4 Now Playing surfaces: Liquid Glass, Material 3 Expressive, Classic, SoundCloud waveform
+- 4 built-in UI languages: English, Myanmar, Japanese, Korean
+- 6 adaptive stream tiers (32-48 kbps Lowest to 256-320+ kbps Hi-Fi)
+- 10-band DSP equalizer, AutoMix transitions, synced Lyrics Theater, local FLAC/WAV/OPUS/MP3 library

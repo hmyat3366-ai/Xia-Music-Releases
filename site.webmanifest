@@ -1,0 +1,26 @@
+{
+  "name": "Xia Music",
+  "short_name": "Xia Music",
+  "description": "Free ad-free cross-platform audio and lossless FLAC music player for Android, iOS, and Windows Desktop.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#070B12",
+  "icons": [
+    {
+      "src": "/logo/xia-icon-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "/logo/xia-icon.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    },
+    {
+      "src": "/logo/xia_mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
