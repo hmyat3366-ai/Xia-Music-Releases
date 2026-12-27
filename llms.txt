@@ -2,10 +2,10 @@
 > Free, ad-free cross-platform music streaming and local lossless FLAC/WAV audio player for Android, iOS, and Windows Desktop.
 
 - Official Website: https://xiamusic.cv/
-- Releases Archive: https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/tag/v1.4.3
+- Releases Archive: https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/tag/v1.4.4
 
 ## Latest Verified Releases
-- Android v1.4.3 (Build 119): 21.21 MB arm64-v8a APK, Android 8.0+ (API 26)
+- Android v1.4.4 (Build 120): 21.21 MB arm64-v8a APK, Android 8.0+ (API 26)
 - iOS v1.3.12 (Build 116): 5.7 MiB unsigned arm64 IPA, iOS 15.0+ (iPhone 7 and newer)
 - Windows Desktop v1.2.8 (Build 128): 43.9 MiB EXE Installer & 54.7 MiB Portable ZIP, Windows 10/11 (x64)
 
