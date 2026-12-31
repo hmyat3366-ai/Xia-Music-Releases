@@ -5,9 +5,9 @@
 - Releases Archive: https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/tag/v1.4.5
 
 ## Latest Verified Releases
-- Android v1.4.5 (Build 121): 21.22 MB arm64-v8a APK, Android 8.0+ (API 26)
+- Android v1.4.6 (Build 122): 20.25 MiB arm64-v8a APK, Android 8.0+ (API 26)
 - iOS v1.3.12 (Build 116): 5.7 MiB unsigned arm64 IPA, iOS 15.0+ (iPhone 7 and newer)
-- Windows Desktop v1.4.7 (Build 147): 28.93 MB Setup EXE & 28.43 MB Portable ZIP (Rust + Tauri v2), Windows 10/11 (x64)
+- Windows Desktop v1.4.9 (Build 149): 28.93 MB Setup EXE & 28.43 MB Portable ZIP (Rust + Tauri v2), Windows 10/11 (x64)
 
 ## Key Capabilities
 - 4 Now Playing surfaces: Liquid Glass, Material 3 Expressive, Classic, SoundCloud waveform
