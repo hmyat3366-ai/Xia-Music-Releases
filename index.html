@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#070B12" />
-    <title>Xia Music — Ad-Free Bit-Perfect Streaming &amp; Local Lossless Player</title>
+    <meta name="theme-color" content="#050507" />
+    <title>Xia Music — Lossless Liquid Glass Player for Android &amp; Windows Rust</title>
     <meta
       name="description"
-      content="Xia Music unites Android (v1.4.6, Kotlin/Compose/C++), Windows Desktop (v1.4.9, Rust + Tauri v2), and Apple XiaCore into a Liquid Glass audio player with ONNX AutoMix, Bit-Perfect USB DAC &amp; WASAPI, Dynamic Tone Pad EQ, and Resilient Streaming."
+      content="Xia Music unites Android (v1.4.6, Kotlin/Compose/C++) and Windows Desktop (v1.4.10, Rust + Tauri v2) into a minimalist Liquid Glass audio player with ONNX AutoMix, Bit-Perfect USB DAC &amp; WASAPI, Dynamic Tone Pad EQ, and Resilient Streaming."
     />
     <meta property="og:title" content="Xia Music — Liquid Glass Cross-Platform Audio" />
     <meta
@@ -22,17 +22,37 @@
     <meta name="twitter:title" content="Xia Music — Liquid Glass Cross-Platform Audio" />
     <meta
       name="twitter:description"
-      content="Android v1.4.6 &amp; Windows Rust v1.4.9: Liquid Glass UI, ONNX AutoMix, Bit-Perfect WASAPI/USB DAC, Synced Lyrics, and Resilient Streaming."
+      content="Android v1.4.6 &amp; Windows Rust v1.4.10: Liquid Glass UI, ONNX AutoMix, Bit-Perfect WASAPI/USB DAC, Synced Lyrics, and Resilient Streaming."
     />
     <meta name="twitter:image" content="https://xiamusic.cv/images/hero/hero-showcase.webp" />
     <link rel="icon" type="image/svg+xml" href="/logo/xia_mark.svg" />
     <link rel="apple-touch-icon" href="/logo/xia-icon-192.webp" />
+    <link rel="preload" href="/fonts/sf_pro_display_regular.otf" as="font" type="font/otf" crossorigin />
+    <link rel="preload" href="/fonts/sf_pro_display_semibold.otf" as="font" type="font/otf" crossorigin />
+    <link rel="preload" href="/fonts/sf_pro_display_bold.otf" as="font" type="font/otf" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Padauk:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Padauk:wght@400;700&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('xia-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : window.matchMedia('(prefers-color-scheme: light)').matches
+              ? 'light'
+              : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#FAFAFC' : '#050507');
+        } catch (e) {}
+      })();
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -40,7 +60,7 @@
         "name": "Xia Music",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Android, Windows, iOS",
-        "softwareVersion": "Android 1.4.6 / Windows 1.4.9 / iOS 1.3.12",
+        "softwareVersion": "Android 1.4.6 / Windows 1.4.10 / iOS 1.3.12",
         "url": "https://xiamusic.cv/",
         "downloadUrl": "https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/latest",
         "offers": {
@@ -48,13 +68,13 @@
           "price": "0",
           "priceCurrency": "USD"
         },
-        "featureList": "Ad-free music streaming, Local lossless FLAC playback, Liquid Glass UI, ONNX AutoMix DJ transitions, Bit-Perfect USB DAC & Windows WASAPI Exclusive, Dynamic Tone Pad & 7-Band EQ, Listen Together party sync, 26 UI languages including Burmese"
+        "featureList": "Ad-free music streaming, Local lossless FLAC playback, Liquid Glass UI, ONNX AutoMix DJ transitions, Bit-Perfect USB DAC & Windows WASAPI Exclusive, Dynamic Tone Pad & 10-Band EQ, Listen Together party sync, 26 UI languages including Burmese"
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-Br5bCic4.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-FDZxEq5H.css">
+    <script type="module" crossorigin src="/assets/index-BENinilE.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BJ4cVyw_.css">
   </head>
-  <body class="bg-[#070B12] text-[#F0F7FF] antialiased selection:bg-[#38BDF8] selection:text-[#070B12]">
+  <body class="antialiased">
     <div id="root"></div>
   </body>
 </html>
