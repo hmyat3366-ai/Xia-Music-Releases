@@ -1,30 +1,30 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" class="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#050507" />
-    <title>Xia Music — Lossless Liquid Glass Player for Android &amp; Windows Rust</title>
+    <meta name="theme-color" content="#FFFFFF" />
+    <title>Xia Music — Music, without limits.</title>
     <meta
       name="description"
-      content="Xia Music unites Android (v1.4.6, Kotlin/Compose/C++) and Windows Desktop (v1.4.10, Rust + Tauri v2) into a minimalist Liquid Glass audio player with ONNX AutoMix, Bit-Perfect USB DAC &amp; WASAPI, Dynamic Tone Pad EQ, and Resilient Streaming."
+      content="Discover, listen, and experience music your way. A lightweight music experience built for every device."
     />
-    <meta property="og:title" content="Xia Music — Liquid Glass Cross-Platform Audio" />
+    <meta property="og:title" content="Xia Music — Music, without limits." />
     <meta
       property="og:description"
-      content="Ad-free streaming, local FLAC/OPUS playback, ONNX AutoMix DJ transitions, Bit-Perfect USB DAC &amp; WASAPI audio, Listen Together party sync, and 26 UI languages including Burmese."
+      content="Discover, listen, and experience music your way. Ad-free streaming, offline downloads, synced lyrics with translation, Listen Together, and cross-platform playback across Android, Desktop, and Apple devices."
     />
     <link rel="canonical" href="https://xiamusic.cv/" />
     <meta property="og:url" content="https://xiamusic.cv/" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://xiamusic.cv/images/hero/hero-showcase.webp" />
+    <meta property="og:image" content="https://xiamusic.cv/images/hero/hero-launch-poster.webp" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Xia Music — Liquid Glass Cross-Platform Audio" />
+    <meta name="twitter:title" content="Xia Music — Music, without limits." />
     <meta
       name="twitter:description"
-      content="Android v1.4.6 &amp; Windows Rust v1.4.10: Liquid Glass UI, ONNX AutoMix, Bit-Perfect WASAPI/USB DAC, Synced Lyrics, and Resilient Streaming."
+      content="A lightweight, ad-free music experience for Android and Desktop with synced lyrics, offline downloads, Listen Together, and personalized mixes."
     />
-    <meta name="twitter:image" content="https://xiamusic.cv/images/hero/hero-showcase.webp" />
+    <meta name="twitter:image" content="https://xiamusic.cv/images/hero/hero-launch-poster.webp" />
     <link rel="icon" type="image/svg+xml" href="/logo/xia_mark.svg" />
     <link rel="apple-touch-icon" href="/logo/xia-icon-192.webp" />
     <link rel="preload" href="/fonts/sf_pro_display_regular.otf" as="font" type="font/otf" crossorigin />
@@ -40,16 +40,12 @@
       (function () {
         try {
           var saved = localStorage.getItem('xia-theme');
-          var theme = saved === 'light' || saved === 'dark'
-            ? saved
-            : window.matchMedia('(prefers-color-scheme: light)').matches
-              ? 'light'
-              : 'dark';
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'light';
           var root = document.documentElement;
           root.classList.remove('light', 'dark');
           root.classList.add(theme);
           var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) meta.setAttribute('content', theme === 'light' ? '#FAFAFC' : '#050507');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#FFFFFF' : '#050507');
         } catch (e) {}
       })();
     </script>
@@ -71,8 +67,8 @@
         "featureList": "Ad-free music streaming, Local lossless FLAC playback, Liquid Glass UI, ONNX AutoMix DJ transitions, Bit-Perfect USB DAC & Windows WASAPI Exclusive, Dynamic Tone Pad & 10-Band EQ, Listen Together party sync, 26 UI languages including Burmese"
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-BENinilE.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BJ4cVyw_.css">
+    <script type="module" crossorigin src="/assets/index-Dy9lbQXW.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Cs58EIwD.css">
   </head>
   <body class="antialiased">
     <div id="root"></div>
