@@ -4,29 +4,51 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#FFFFFF" />
-    <title>Xia Music — Music, without limits.</title>
+    <title>Xia Music — Free, Ad-Free Music Player for Android, Windows &amp; iOS</title>
     <meta
       name="description"
-      content="Discover, listen, and experience music your way. A lightweight music experience built for every device."
+      content="Xia Music is a free, ad-free music player for Android, Windows, and iOS with lossless FLAC playback, synced lyrics, offline downloads, and personalized mixes."
     />
-    <meta property="og:title" content="Xia Music — Music, without limits." />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="application-name" content="Xia Music" />
+    <meta name="author" content="Xia Music" />
+
+    <link rel="canonical" href="https://xiamusic.cv/" />
+    <link rel="alternate" hreflang="en" href="https://xiamusic.cv/" />
+    <link rel="alternate" hreflang="my" href="https://xiamusic.cv/?lang=my" />
+    <link rel="alternate" hreflang="x-default" href="https://xiamusic.cv/" />
+
+    <meta property="og:site_name" content="Xia Music" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="my_MM" />
+    <meta property="og:title" content="Xia Music — Free, Ad-Free Music Player for Android, Windows &amp; iOS" />
     <meta
       property="og:description"
-      content="Discover, listen, and experience music your way. Ad-free streaming, offline downloads, synced lyrics with translation, Listen Together, and cross-platform playback across Android, Desktop, and Apple devices."
+      content="Free, ad-free music streaming and local lossless FLAC playback with synced lyrics, offline downloads, and personalized mixes across Android, Windows, and iOS."
     />
-    <link rel="canonical" href="https://xiamusic.cv/" />
     <meta property="og:url" content="https://xiamusic.cv/" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://xiamusic.cv/images/hero/hero-launch-poster.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Xia Music app interface across Android and Windows Desktop" />
+
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Xia Music — Music, without limits." />
+    <meta name="twitter:title" content="Xia Music — Free, Ad-Free Music Player for Android, Windows &amp; iOS" />
     <meta
       name="twitter:description"
-      content="A lightweight, ad-free music experience for Android and Desktop with synced lyrics, offline downloads, Listen Together, and personalized mixes."
+      content="Ad-free music streaming, local lossless FLAC playback, synced lyrics, and offline downloads for Android, Windows, and iOS."
     />
     <meta name="twitter:image" content="https://xiamusic.cv/images/hero/hero-launch-poster.webp" />
+    <meta name="twitter:image:alt" content="Xia Music app interface across Android and Windows Desktop" />
+
     <link rel="icon" type="image/svg+xml" href="/logo/xia_mark.svg" />
     <link rel="apple-touch-icon" href="/logo/xia-icon-192.webp" />
+    <link rel="preload" href="/images/hero/hero-launch-poster.webp" as="image" type="image/webp" />
     <link rel="preload" href="/fonts/sf_pro_display_regular.otf" as="font" type="font/otf" crossorigin />
     <link rel="preload" href="/fonts/sf_pro_display_semibold.otf" as="font" type="font/otf" crossorigin />
     <link rel="preload" href="/fonts/sf_pro_display_bold.otf" as="font" type="font/otf" crossorigin />
@@ -52,25 +74,125 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Xia Music",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Android, Windows, iOS",
-        "softwareVersion": "Android 1.4.6 / Windows 1.4.10 / iOS 1.3.12",
-        "url": "https://xiamusic.cv/",
-        "downloadUrl": "https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/latest",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "featureList": "Ad-free music streaming, Local lossless FLAC playback, Liquid Glass UI, ONNX AutoMix DJ transitions, Bit-Perfect USB DAC & Windows WASAPI Exclusive, Dynamic Tone Pad & 10-Band EQ, Listen Together party sync, 26 UI languages including Burmese"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://xiamusic.cv/#organization",
+            "name": "Xia Music",
+            "url": "https://xiamusic.cv/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://xiamusic.cv/logo/xia-icon-192.webp",
+              "width": 192,
+              "height": 192
+            },
+            "sameAs": [
+              "https://github.com/hmyat3366-ai/Xia-Music",
+              "https://github.com/hmyat3366-ai/Xia-Music-Releases"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://xiamusic.cv/#website",
+            "url": "https://xiamusic.cv/",
+            "name": "Xia Music",
+            "inLanguage": ["en", "my"],
+            "publisher": {
+              "@id": "https://xiamusic.cv/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://xiamusic.cv/#webpage",
+            "url": "https://xiamusic.cv/",
+            "name": "Xia Music — Free, Ad-Free Music Player for Android, Windows & iOS",
+            "description": "Xia Music is a free, ad-free music player for Android, Windows, and iOS with lossless FLAC playback, synced lyrics, offline downloads, and personalized mixes.",
+            "isPartOf": {
+              "@id": "https://xiamusic.cv/#website"
+            },
+            "about": {
+              "@id": "https://xiamusic.cv/#app"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://xiamusic.cv/images/hero/hero-launch-poster.webp",
+              "width": 1600,
+              "height": 900
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://xiamusic.cv/#app",
+            "name": "Xia Music",
+            "applicationCategory": "MultimediaApplication",
+            "applicationSubCategory": "MusicPlayer",
+            "operatingSystem": "Android 8.0+, Windows 10, Windows 11, iOS 15.0+",
+            "softwareVersion": "Android 1.4.6 / Windows 1.4.10 / iOS 1.3.12",
+            "description": "Free, ad-free music player for Android, Windows, and iOS with lossless FLAC playback, synced lyrics with translation, offline downloads, Bit-Perfect audio, and personalized mixes.",
+            "url": "https://xiamusic.cv/",
+            "downloadUrl": "https://xiamusic.cv/#download",
+            "installUrl": "https://xiamusic.cv/#download",
+            "image": "https://xiamusic.cv/images/hero/hero-launch-poster.webp",
+            "screenshot": [
+              "https://xiamusic.cv/screenshots/android-latest-now-playing.webp",
+              "https://xiamusic.cv/screenshots/desktop-v149-home.webp",
+              "https://xiamusic.cv/screenshots/android-latest-home.webp"
+            ],
+            "publisher": {
+              "@id": "https://xiamusic.cv/#organization"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock"
+            },
+            "featureList": [
+              "Ad-free music streaming",
+              "Local lossless FLAC and MP3 playback",
+              "Synced lyrics with inline translation across 21 languages",
+              "Dynamic Tone Pad, Equalizer, and AutoMix crossfade",
+              "Bit-Perfect USB DAC and desktop audio output",
+              "Offline album and playlist downloads",
+              "Daily Supermix, Discover Mix, and Replay recaps"
+            ]
+          }
+        ]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-C_uzHA2z.js"></script>
+    <script type="module" crossorigin src="/assets/index-CprlOXIK.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-C8zkIJEd.css">
   </head>
   <body class="antialiased">
-    <div id="root"></div>
+    <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Xia Music — Free, Ad-Free Music Player</h1>
+        <p>
+          Discover, listen, and experience music your way with ad-free streaming, local lossless FLAC
+          playback, synced lyrics with translation, offline downloads, and personalized mixes across
+          Android, Windows, and iOS.
+        </p>
+        <h2>Download Xia Music</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/download/v1.4.6/XiaMusic-v1.4.6_arm64-v8a.apk">
+              Android (v1.4.6 · Android 8.0+)
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/download/v1.4.10-pc/XiaMusic-Setup-1.4.10.exe">
+              Windows Desktop (v1.4.10 · Windows 10 / 11 64-bit)
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/hmyat3366-ai/Xia-Music-Releases/releases/download/v1.3.12/XiaMusic-iOS-iPhone7-unsigned.ipa">
+              Apple iOS (v1.3.12 · iOS 15.0+)
+            </a>
+          </li>
+        </ul>
+      </main>
+    </noscript>
   </body>
 </html>
