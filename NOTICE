@@ -1,0 +1,43 @@
+Xia Music — Copyright, License & Upstream Attribution Notice
+============================================================
+
+Copyright (C) 2026–2027 Xia Music (https://github.com/hmyat3366-ai)
+Website: https://xiamusic.cv/
+
+1. Software License (Mobile: Android & iOS, Desktop: Windows)
+--------------------------------------------------------------
+Xia Music applications (Android, Windows Desktop, and iOS/macOS clients) include
+code derived from and modified from upstream GPL-3.0 open-source projects.
+In accordance with Section 5 of the GNU General Public License Version 3 (GPL-3.0),
+the Xia Music client software is licensed under the GNU General Public License v3.0
+(see the LICENSE file in this repository).
+
+Modified notices:
+- Modified and maintained by Xia Music (hmyat3366-ai), 2026–2027.
+- Includes Xia Music Aurora Prism UI/UX redesign, multi-platform builds
+  (Android, Windows Rust/Tauri desktop, iOS), Burmese & multilingual localization,
+  custom playback/network/DSP enhancements, and centralized update delivery.
+
+2. Upstream Open-Source Credits
+-------------------------------
+Xia Music gratefully acknowledges and credits the following upstream projects
+and their maintainers:
+
+- BitChord & BitChord-PC (TeamBitChord)
+  - Android: https://github.com/TeamBitChord/BitChord (GPL-3.0)
+  - Desktop: https://github.com/TeamBitChord/BitChord-PC (GPL-3.0)
+
+- SimpMusic (maxrave-dev)
+  - https://github.com/maxrave-dev/SimpMusic (GPL-3.0)
+
+- Orpheon (kota-zo)
+  - https://github.com/kota-zo/Orpheon (GPL-3.0)
+
+3. Brand Identity, Trademarks & Original Assets
+-----------------------------------------------
+The "Xia Music" name, "Aurora Prism" brand identity, custom logos, icons,
+illustrations, marketing videos, and original product landing website assets
+(https://xiamusic.cv/) are original works of Xia Music (Copyright (C) 2026–2027
+Xia Music). All rights reserved for brand names, trademarks, and original visual
+brand assets; GPL-3.0 software rights do not grant trademark rights to use the
+Xia Music name or branding for unrelated or misleading distributions.
